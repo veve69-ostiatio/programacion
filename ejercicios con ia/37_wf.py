@@ -45,7 +45,11 @@ while opcion != "0":
             
         
         case "3":
-            pass
+            if incidencias == 0:
+                print("No hay incidencias para cerrar.")
+            else:
+                incidencias -= 1
+                print("Incidencia cerrada. Pendientes:", incidencias)
 
         case "0":
             print("Saliendo del programa...")
